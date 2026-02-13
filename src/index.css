@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --bg-color: #0F172A;
+  --text-color: #E5E7EB;
+  --primary-color: #38BDF8;
+  --header-bg: #020617;
+  --header-height: 80px;
+}
+
+/* Global resets for clean flow */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+  /* Prevent horizontal scroll only */
+  background-color: var(--bg-color);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text-color);
+}
+
+/* Ensure nothing hides under header */
+main {
+  display: block;
+  position: relative;
+  width: 100%;
+}
+
+/* Typography & Utility classes */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+/* Keep previous button/card styles if needed, but ensure they don't break layout */
+.btn {
+  padding: 12px 28px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #0284c7, #38BDF8);
+  color: white;
+  box-shadow: 0 4px 20px rgba(56, 189, 248, 0.3);
+}
+
+.btn-primary:hover {
+  box-shadow: 0 8px 30px rgba(56, 189, 248, 0.5);
+  transform: translateY(-2px);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 2.5rem;
+  transition: all 0.3s ease;
+}
